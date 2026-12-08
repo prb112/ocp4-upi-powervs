@@ -22,7 +22,7 @@ terraform {
   required_providers {
     ibm = {
       source  = "IBM-Cloud/ibm"
-      version = "2.2.2"
+      version = "2.11.0"
     }
     ignition = {
       source  = "community-terraform-providers/ignition"
